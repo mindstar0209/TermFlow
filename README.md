@@ -1,5 +1,3 @@
-[![Lint](https://github.com/endalk200/termflow/actions/workflows/lint.yaml/badge.svg)](https://github.com/endalk200/termflow/actions/workflows/lint.yaml)
-
 # Termflow
 
 Termflow is a CLI-first application designed to help developers and command-line users bookmark, organize, and efficiently use terminal commands.
